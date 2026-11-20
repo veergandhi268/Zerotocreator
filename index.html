@@ -1,0 +1,837 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>How to Make Money Using AI — 25 Proven Ideas | ₹149 Only</title>
+  <meta name="description" content="25 proven ways to earn money using AI tools. Limited time — ₹149 instead of ₹499!"/>
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet"/>
+  <script src="https://sdk.cashfree.com/js/v3/cashfree.js"></script>
+
+  <style>
+    :root {
+      --gold: #f59e0b;
+      --gold-light: #fcd34d;
+      --green: #22c55e;
+      --purple: #7c3aed;
+      --purple-light: #a78bfa;
+      --bg: #060612;
+      --card: rgba(255,255,255,0.04);
+      --border: rgba(255,255,255,0.08);
+    }
+    *,*::before,*::after{margin:0;padding:0;box-sizing:border-box;}
+    html{scroll-behavior:smooth;}
+    body{
+      font-family:'Inter',system-ui,sans-serif;
+      background:var(--bg);
+      color:#e8e8f0;
+      overflow-x:hidden;
+      line-height:1.6;
+    }
+
+    /* ── ANNOUNCEMENT BAR ── */
+    .topbar{
+      background:linear-gradient(90deg,#4f46e5,#7c3aed,#ec4899,#7c3aed,#4f46e5);
+      background-size:300% 100%;
+      animation:barMove 5s linear infinite;
+      text-align:center;
+      padding:9px 20px;
+      font-size:13px;
+      font-weight:700;
+      letter-spacing:.3px;
+    }
+    @keyframes barMove{0%{background-position:0% 50%}100%{background-position:300% 50%}}
+
+    /* ── CONTAINER ── */
+    .wrap{max-width:900px;margin:0 auto;padding:0 20px;}
+
+    /* ── HERO ── */
+    .hero{
+      padding:60px 0 0;
+      text-align:center;
+      position:relative;
+    }
+    .hero::before{
+      content:'';
+      position:fixed;top:0;left:0;right:0;bottom:0;
+      background:
+        radial-gradient(ellipse 60% 40% at 50% 10%, rgba(124,58,237,.18) 0%, transparent 70%),
+        radial-gradient(ellipse 40% 30% at 80% 80%, rgba(236,72,153,.1) 0%, transparent 60%);
+      pointer-events:none;z-index:0;
+    }
+
+    .hero-inner{position:relative;z-index:1;}
+
+    .badge{
+      display:inline-flex;align-items:center;gap:6px;
+      background:rgba(245,158,11,.12);
+      border:1px solid rgba(245,158,11,.35);
+      color:var(--gold);
+      padding:7px 18px;border-radius:999px;
+      font-size:12px;font-weight:800;
+      text-transform:uppercase;letter-spacing:1.2px;
+      margin-bottom:28px;
+    }
+
+    /* ── 3D BOOK MOCKUP ── */
+    .book-scene{
+      perspective:1200px;
+      display:flex;
+      justify-content:center;
+      align-items:center;
+      width:100%;
+      margin:0 auto 36px;
+    }
+    .book-3d{
+      width:260px;
+      height:360px;
+      position:relative;
+      transform-style:preserve-3d;
+      transform:rotateY(-28deg) rotateX(4deg);
+      filter:drop-shadow(0 50px 80px rgba(124,58,237,.55)) drop-shadow(0 20px 40px rgba(0,0,0,.8));
+      transition:transform .4s ease;
+      cursor:pointer;
+    }
+    .book-3d:hover{transform:rotateY(-18deg) rotateX(2deg) scale(1.03);}
+
+    /* Front cover */
+    .book-front{
+      position:absolute;
+      width:260px;height:360px;
+      background:url('ebook-cover.jpg') center/cover no-repeat;
+      border-radius:2px 8px 8px 2px;
+      transform:translateZ(18px);
+      box-shadow:inset -3px 0 8px rgba(0,0,0,.3);
+      overflow:hidden;
+    }
+    .book-front::after{
+      content:'';
+      position:absolute;inset:0;
+      background:linear-gradient(130deg,rgba(255,255,255,.12) 0%,transparent 50%,rgba(0,0,0,.1) 100%);
+    }
+
+    /* Spine */
+    .book-spine{
+      position:absolute;
+      width:36px;height:360px;
+      left:-18px;
+      background:linear-gradient(180deg,#1a0a4a 0%,#2d1b8a 50%,#1a0a4a 100%);
+      transform:rotateY(-90deg) translateZ(18px);
+      transform-origin:right center;
+      border-radius:2px 0 0 2px;
+      display:flex;align-items:center;justify-content:center;
+    }
+    .book-spine-text{
+      writing-mode:vertical-rl;
+      text-orientation:mixed;
+      transform:rotate(180deg);
+      font-size:9px;font-weight:800;
+      color:rgba(255,255,255,.7);
+      letter-spacing:1.5px;
+      text-transform:uppercase;
+      white-space:nowrap;
+    }
+
+    /* Back cover */
+    .book-back{
+      position:absolute;
+      width:260px;height:360px;
+      background:linear-gradient(135deg,#0d0730,#1a0a5e);
+      border-radius:8px 2px 2px 8px;
+      transform:translateZ(-18px);
+    }
+
+    /* Pages edge */
+    .book-pages{
+      position:absolute;
+      width:36px;height:356px;
+      right:-18px;top:2px;
+      background:repeating-linear-gradient(90deg,
+        #c8c8c8 0px,#c8c8c8 .5px,
+        #e8e8e8 1px,#f0f0f0 2px,
+        #d8d8d8 2.5px
+      );
+      transform:rotateY(90deg) translateZ(242px);
+      transform-origin:left center;
+    }
+
+    /* ── GLOW RING UNDER BOOK ── */
+    .book-glow{
+      width:200px;height:20px;
+      background:radial-gradient(ellipse,rgba(124,58,237,.5) 0%,transparent 70%);
+      margin:0 auto -10px;
+      border-radius:50%;
+      animation:glowPulse 2.5s ease-in-out infinite;
+    }
+    @keyframes glowPulse{0%,100%{opacity:.6;transform:scaleX(1)}50%{opacity:1;transform:scaleX(1.1)}}
+
+    /* ── TITLE BELOW BOOK ── */
+    .ebook-name{
+      font-size:clamp(.9rem,2.5vw,1.1rem);
+      font-weight:700;
+      color:#a78bfa;
+      text-transform:uppercase;
+      letter-spacing:1.5px;
+      margin-bottom:6px;
+    }
+
+    /* ── PRICE BLOCK ── */
+    .price-block{
+      display:flex;
+      flex-direction:column;
+      align-items:center;
+      margin:16px 0 32px;
+    }
+    .price-was{
+      font-size:16px;color:#475569;
+      text-decoration:line-through;
+      font-weight:600;
+      margin-bottom:4px;
+    }
+    .price-now{
+      font-size:clamp(3.5rem,10vw,5.5rem);
+      font-weight:900;
+      color:var(--green);
+      line-height:1;
+      letter-spacing:-2px;
+    }
+    .price-currency{font-size:2rem;vertical-align:super;letter-spacing:0;}
+    .price-save{
+      display:inline-flex;align-items:center;gap:6px;
+      background:rgba(34,197,94,.12);
+      border:1px solid rgba(34,197,94,.3);
+      color:var(--green);
+      padding:5px 16px;border-radius:999px;
+      font-size:13px;font-weight:800;
+      margin-top:8px;
+    }
+
+    /* ── CTA BUTTON ── */
+    .cta-wrap{text-align:center;margin-bottom:16px;}
+    .cta-btn{
+      display:inline-flex;align-items:center;justify-content:center;gap:10px;
+      background:linear-gradient(135deg,#f59e0b 0%,#f97316 100%);
+      color:#000;font-size:19px;font-weight:900;
+      padding:20px 48px;border-radius:14px;
+      border:none;cursor:pointer;
+      text-decoration:none;
+      transition:all .2s;
+      box-shadow:0 10px 40px rgba(245,158,11,.4),0 2px 0 rgba(0,0,0,.3) inset;
+      letter-spacing:.2px;
+      width:100%;max-width:460px;
+      position:relative;overflow:hidden;
+    }
+    .cta-btn::before{
+      content:'';position:absolute;
+      top:0;left:-100%;width:50%;height:100%;
+      background:linear-gradient(90deg,transparent,rgba(255,255,255,.35),transparent);
+      animation:shine 2.5s infinite;
+    }
+    @keyframes shine{0%{left:-100%}60%{left:150%}100%{left:150%}}
+    .cta-btn:hover{transform:translateY(-3px);box-shadow:0 16px 50px rgba(245,158,11,.55);}
+    .cta-btn:active{transform:translateY(0);}
+
+    .trust-row{
+      display:flex;align-items:center;justify-content:center;
+      gap:24px;flex-wrap:wrap;
+      font-size:12px;color:#475569;
+      margin-top:14px;
+    }
+    .trust-row span{display:flex;align-items:center;gap:5px;}
+
+
+    /* ── SECTION TEMPLATE ── */
+    .section{padding:64px 0;border-top:1px solid var(--border);position:relative;z-index:1;}
+    .section-title{
+      font-size:clamp(1.5rem,4vw,2.2rem);
+      font-weight:900;text-align:center;
+      margin-bottom:40px;
+      line-height:1.2;
+    }
+
+    /* ── WHAT'S INSIDE CARDS ── */
+    .benefits-grid{
+      display:grid;
+      grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+      gap:16px;
+    }
+    .bcard{
+      background:var(--card);
+      border:1px solid var(--border);
+      border-radius:16px;
+      padding:24px;
+      transition:all .2s;
+      position:relative;overflow:hidden;
+    }
+    .bcard::before{
+      content:'';position:absolute;
+      top:0;left:0;right:0;height:2px;
+      background:linear-gradient(90deg,var(--purple),var(--gold));
+      opacity:0;transition:opacity .2s;
+    }
+    .bcard:hover{border-color:rgba(124,58,237,.35);transform:translateY(-3px);}
+    .bcard:hover::before{opacity:1;}
+    .bcard-icon{font-size:32px;margin-bottom:12px;}
+    .bcard h3{font-size:15px;font-weight:800;margin-bottom:7px;color:#f1f5f9;}
+    .bcard p{font-size:13px;color:#64748b;line-height:1.55;}
+
+    /* ── IDEAS GRID ── */
+    .ideas-grid{
+      display:grid;
+      grid-template-columns:repeat(auto-fill,minmax(185px,1fr));
+      gap:10px;
+      margin-top:28px;
+    }
+    .idea{
+      display:flex;align-items:center;gap:10px;
+      background:var(--card);
+      border:1px solid var(--border);
+      border-radius:10px;
+      padding:12px 15px;
+      font-size:13px;color:#cbd5e1;
+      transition:all .15s;
+    }
+    .idea:hover{border-color:rgba(34,197,94,.3);color:#f1f5f9;}
+    .idea .tick{
+      width:20px;height:20px;border-radius:50%;
+      background:rgba(34,197,94,.15);
+      border:1px solid rgba(34,197,94,.3);
+      display:flex;align-items:center;justify-content:center;
+      flex-shrink:0;font-size:11px;color:var(--green);
+      font-weight:900;
+    }
+
+    /* ── TESTIMONIALS ── */
+    .tgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px;}
+    .tcard{
+      background:var(--card);
+      border:1px solid var(--border);
+      border-radius:16px;
+      padding:22px;
+      position:relative;
+    }
+    .tcard::before{
+      content:'"';
+      position:absolute;top:-8px;left:16px;
+      font-size:60px;line-height:1;
+      color:var(--purple);opacity:.3;
+      font-family:Georgia,serif;
+    }
+    .stars{color:var(--gold);font-size:14px;margin-bottom:10px;}
+    .ttext{font-size:14px;color:#94a3b8;line-height:1.65;margin-bottom:14px;}
+    .tauthor{font-size:13px;font-weight:800;color:var(--purple-light);}
+    .tplace{font-size:11px;color:#475569;}
+
+    /* ── GUARANTEE ── */
+    .guarantee{
+      background:linear-gradient(135deg,rgba(34,197,94,.07),rgba(34,197,94,.03));
+      border:1px solid rgba(34,197,94,.2);
+      border-radius:20px;
+      padding:40px 32px;
+      text-align:center;
+      margin:0 auto;
+      max-width:640px;
+    }
+    .g-icon{font-size:64px;margin-bottom:16px;}
+    .guarantee h3{font-size:22px;font-weight:900;color:var(--green);margin-bottom:10px;}
+    .guarantee p{font-size:14px;color:#94a3b8;max-width:460px;margin:0 auto;line-height:1.6;}
+
+    /* ── BONUS BOX ── */
+    .bonus-box{
+      background:linear-gradient(135deg,rgba(245,158,11,.08),rgba(249,115,22,.05));
+      border:1px solid rgba(245,158,11,.2);
+      border-radius:16px;padding:28px 24px;
+      display:flex;gap:20px;align-items:flex-start;
+    }
+    .bonus-icon{font-size:36px;flex-shrink:0;}
+    .bonus-box h4{font-size:16px;font-weight:800;color:var(--gold);margin-bottom:6px;}
+    .bonus-box p{font-size:13px;color:#94a3b8;line-height:1.5;}
+
+    /* ── FAQ ── */
+    .faq-list{display:flex;flex-direction:column;gap:10px;}
+    .faq{
+      background:var(--card);
+      border:1px solid var(--border);
+      border-radius:12px;overflow:hidden;
+    }
+    .faq-q{
+      display:flex;justify-content:space-between;align-items:center;
+      padding:17px 22px;cursor:pointer;
+      font-weight:700;font-size:14px;
+      user-select:none;transition:background .2s;
+    }
+    .faq-q:hover{background:rgba(255,255,255,.03);}
+    .faq-arr{transition:transform .3s;font-size:11px;color:#64748b;flex-shrink:0;margin-left:12px;}
+    .faq.open .faq-arr{transform:rotate(180deg);}
+    .faq-a{max-height:0;overflow:hidden;transition:max-height .35s ease;}
+    .faq.open .faq-a{max-height:200px;}
+    .faq-a-in{padding:0 22px 18px;font-size:13px;color:#94a3b8;line-height:1.65;}
+
+    /* ── BOTTOM CTA SECTION ── */
+    .bottom-cta{
+      text-align:center;
+      padding:80px 0 60px;
+      position:relative;z-index:1;
+    }
+    .bottom-cta h2{font-size:clamp(1.8rem,5vw,2.8rem);font-weight:900;margin-bottom:14px;line-height:1.2;}
+    .bottom-cta p{color:#64748b;font-size:16px;margin-bottom:36px;}
+
+    /* ── FOOTER ── */
+    footer{
+      border-top:1px solid var(--border);
+      padding:28px 20px;
+      text-align:center;
+      font-size:12px;color:#334155;
+    }
+    footer a{color:#475569;text-decoration:none;}
+    footer a:hover{color:#94a3b8;}
+
+    /* ── MODAL ── */
+    .modal-ov{
+      display:none;position:fixed;inset:0;
+      background:rgba(0,0,0,.8);backdrop-filter:blur(6px);
+      z-index:1000;align-items:center;justify-content:center;padding:20px;
+    }
+    .modal-ov.on{display:flex;}
+    .modal{
+      background:#0e0e1e;
+      border:1px solid rgba(255,255,255,.1);
+      border-radius:20px;
+      padding:36px 32px;
+      max-width:440px;width:100%;
+      position:relative;
+      animation:mIn .28s cubic-bezier(.34,1.56,.64,1);
+    }
+    @keyframes mIn{from{transform:scale(.9) translateY(20px);opacity:0}to{transform:none;opacity:1}}
+    .modal-x{
+      position:absolute;top:14px;right:16px;
+      background:none;border:none;color:#64748b;
+      font-size:22px;cursor:pointer;line-height:1;padding:4px;
+    }
+    .modal-x:hover{color:#fff;}
+    .modal-logo{font-size:28px;margin-bottom:10px;}
+    .modal h2{font-size:20px;font-weight:900;margin-bottom:4px;}
+    .modal-sub{font-size:13px;color:#64748b;margin-bottom:24px;}
+    .modal-sub strong{color:var(--green);}
+    .fgrp{margin-bottom:14px;}
+    .fgrp label{display:block;font-size:12px;font-weight:700;color:#64748b;margin-bottom:5px;text-transform:uppercase;letter-spacing:.5px;}
+    .fgrp input{
+      width:100%;background:rgba(255,255,255,.05);
+      border:1px solid rgba(255,255,255,.1);
+      border-radius:10px;padding:12px 14px;
+      color:#e2e8f0;font-size:14px;font-family:inherit;
+      outline:none;transition:border-color .2s;
+    }
+    .fgrp input:focus{border-color:rgba(124,58,237,.55);}
+    .fgrp input::placeholder{color:#334155;}
+    .pay-btn{
+      width:100%;
+      background:linear-gradient(135deg,#f59e0b,#f97316);
+      color:#000;font-size:16px;font-weight:900;
+      padding:16px;border-radius:12px;border:none;
+      cursor:pointer;transition:all .2s;
+      margin-top:6px;font-family:inherit;
+      position:relative;overflow:hidden;
+    }
+    .pay-btn::before{
+      content:'';position:absolute;
+      top:0;left:-100%;width:50%;height:100%;
+      background:linear-gradient(90deg,transparent,rgba(255,255,255,.3),transparent);
+      animation:shine 2.5s infinite;
+    }
+    .pay-btn:hover{transform:translateY(-2px);box-shadow:0 8px 28px rgba(245,158,11,.4);}
+    .pay-btn:disabled{opacity:.6;cursor:not-allowed;transform:none;}
+    .modal-lock{font-size:11px;color:#334155;text-align:center;margin-top:12px;}
+
+    /* ── TOAST ── */
+    .toast{
+      position:fixed;bottom:28px;left:50%;
+      transform:translateX(-50%) translateY(80px);
+      background:#1e1b4b;border:1px solid rgba(124,58,237,.4);
+      color:#e2e8f0;padding:12px 28px;
+      border-radius:999px;font-size:14px;font-weight:700;
+      z-index:2000;transition:transform .3s;white-space:nowrap;
+    }
+    .toast.on{transform:translateX(-50%) translateY(0);}
+
+    /* ── RESPONSIVE ── */
+    @media(max-width:580px){
+      .book-3d{width:200px;height:278px;}
+      .book-front{width:200px;height:278px;}
+      .book-back{width:200px;height:278px;}
+      .book-pages{height:274px;}
+      .book-spine{height:278px;}
+      .cta-btn{font-size:16px;padding:17px 24px;}
+      .modal{padding:28px 20px;}
+      .bonus-box{flex-direction:column;gap:10px;}
+    }
+  </style>
+</head>
+<body>
+
+<!-- TOP BAR -->
+<div class="topbar">🔥 Flash Sale — 70% OFF! Price goes back to ₹499 soon. Grab it now!</div>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-inner">
+  <div class="wrap">
+
+    <div class="badge">🤖 The Complete AI Income Playbook · 2026–27 Edition</div>
+
+    <!-- ══ 3D BOOK MOCKUP ══ -->
+    <div class="book-scene">
+      <div class="book-3d" id="book3d">
+        <div class="book-back"></div>
+        <div class="book-pages"></div>
+        <div class="book-spine">
+          <div class="book-spine-text">How to Make Money Using AI</div>
+        </div>
+        <div class="book-front"></div>
+      </div>
+    </div>
+
+    <!-- Glow under book -->
+    <div class="book-glow"></div>
+
+    <!-- eBook Title -->
+    <div style="margin-top:28px;">
+      <div class="ebook-name">📘 eBook — PDF Instant Download</div>
+      <h1 style="font-size:clamp(1.6rem,4.5vw,2.6rem);font-weight:900;line-height:1.15;margin-bottom:6px;">
+        How to Make <span style="color:var(--gold)">Money</span> Using <span style="background:linear-gradient(135deg,#60a5fa,#a78bfa);-webkit-background-clip:text;-webkit-text-fill-color:transparent;">AI</span>
+      </h1>
+      <p style="font-size:14px;color:#64748b;font-weight:600;letter-spacing:.5px;text-transform:uppercase;">25 Proven Ideas · ChatGPT · Claude · Free AI Tools</p>
+    </div>
+
+    <!-- ══ PRICE BLOCK ══ -->
+    <div class="price-block">
+      <div class="price-was">Regular Price: ₹499</div>
+      <div class="price-now"><span class="price-currency">₹</span>149</div>
+      <div class="price-save">🎉 You Save ₹350 — 70% OFF</div>
+    </div>
+
+    <!-- CTA -->
+    <div class="cta-wrap">
+      <a href="https://payments.cashfree.com/forms/zerotocreator" class="cta-btn">
+        ⚡ Get Instant Access — Only ₹149
+      </a>
+    </div>
+    <div class="trust-row">
+      <span>🔒 Secure Payment</span>
+      <span>⚡ Instant PDF Download</span>
+      <span>✅ Cashfree Protected</span>
+    </div>
+
+
+
+
+  </div>
+  </div>
+</section>
+
+<!-- ══ WHAT'S INSIDE ══ -->
+<section class="section">
+  <div class="wrap">
+    <h2 class="section-title">What You Get Inside This <span style="color:var(--gold)">₹149 eBook</span></h2>
+    <div class="benefits-grid">
+      <div class="bcard">
+        <div class="bcard-icon">📋</div>
+        <h3>25 Actionable AI Income Ideas</h3>
+        <p>Every idea is tested and explained clearly — from quick freelancing gigs to passive income streams powered by AI.</p>
+      </div>
+      <div class="bcard">
+        <div class="bcard-icon">🛠️</div>
+        <h3>Tools Listed for Every Idea</h3>
+        <p>Exact AI tools (mostly free) to get started with each method — no guessing, no expensive subscriptions needed.</p>
+      </div>
+      <div class="bcard">
+        <div class="bcard-icon">🚀</div>
+        <h3>Beginner-Friendly Roadmap</h3>
+        <p>Zero tech skills needed. Each chapter tells you exactly what to do on Day 1 to earn your first ₹.</p>
+      </div>
+      <div class="bcard">
+        <div class="bcard-icon">💰</div>
+        <h3>Real Earning Estimates</h3>
+        <p>See realistic income ranges for each method — from ₹5,000/month side income to ₹1 lakh+ for advanced strategies.</p>
+      </div>
+      <div class="bcard">
+        <div class="bcard-icon">🤖</div>
+        <h3>ChatGPT + Claude Prompts</h3>
+        <p>25 copy-paste prompts so you can start producing AI output immediately — no prompt engineering experience needed.</p>
+      </div>
+      <div class="bcard">
+        <div class="bcard-icon">📱</div>
+        <h3>Read on Any Device</h3>
+        <p>Instant PDF download — mobile, tablet, desktop. Keep it forever. No DRM, no expiry, yours for life.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══ BONUS SECTION ══ -->
+<section class="section" style="border-top-color:rgba(245,158,11,.12);">
+  <div class="wrap">
+    <h2 class="section-title">🎁 FREE Bonuses Included</h2>
+    <div style="display:flex;flex-direction:column;gap:14px;">
+      <div class="bonus-box">
+        <div class="bonus-icon">📅</div>
+        <div>
+          <h4>Bonus #1 — 30-Day Action Plan</h4>
+          <p>A day-by-day plan for your first month. Know exactly what to do every single day to go from zero to your first AI income.</p>
+        </div>
+      </div>
+      <div class="bonus-box">
+        <div class="bonus-icon">📝</div>
+        <div>
+          <h4>Bonus #2 — 25 Copy-Paste Prompts</h4>
+          <p>Ready-to-use AI prompts for each of the 25 income ideas. Just paste into ChatGPT or Claude and start producing results.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══ 25 IDEAS PREVIEW ══ -->
+<section class="section">
+  <div class="wrap">
+    <h2 class="section-title">A Sneak Peek at the <span style="color:var(--green)">25 Ideas</span> Inside</h2>
+    <div class="ideas-grid">
+      <div class="idea"><div class="tick">✓</div>AI Freelance Writing</div>
+      <div class="idea"><div class="tick">✓</div>YouTube Automation</div>
+      <div class="idea"><div class="tick">✓</div>AI Thumbnail Design</div>
+      <div class="idea"><div class="tick">✓</div>Sell AI Art / Images</div>
+      <div class="idea"><div class="tick">✓</div>ChatGPT Consulting</div>
+      <div class="idea"><div class="tick">✓</div>AI Voiceover Services</div>
+      <div class="idea"><div class="tick">✓</div>Prompt Engineering</div>
+      <div class="idea"><div class="tick">✓</div>AI Video Editing</div>
+      <div class="idea"><div class="tick">✓</div>Niche Blogging with AI</div>
+      <div class="idea"><div class="tick">✓</div>AI Course Creation</div>
+      <div class="idea"><div class="tick">✓</div>Chatbot Development</div>
+      <div class="idea"><div class="tick">✓</div>Social Media Content</div>
+      <div class="idea"><div class="tick">✓</div>AI Resume Writing</div>
+      <div class="idea"><div class="tick">✓</div>Translation Services</div>
+      <div class="idea"><div class="tick">✓</div>AI Email Marketing</div>
+      <div class="idea"><div class="tick">✓</div>Digital Product Creation</div>
+      <div class="idea"><div class="tick">✓</div>AI SEO Services</div>
+      <div class="idea"><div class="tick">✓</div>Affiliate Marketing + AI</div>
+      <div class="idea"><div class="tick">✓</div>AI App Development</div>
+      <div class="idea"><div class="tick">✓</div>Stock Photos with AI</div>
+      <div class="idea"><div class="tick">✓</div>AI Copywriting Agency</div>
+      <div class="idea"><div class="tick">✓</div>Virtual Assistant (AI)</div>
+      <div class="idea"><div class="tick">✓</div>AI Research Services</div>
+      <div class="idea"><div class="tick">✓</div>Podcast with AI</div>
+      <div class="idea"><div class="tick" style="color:var(--gold);border-color:rgba(245,158,11,.4);background:rgba(245,158,11,.1);">★</div>+1 Bonus Secret Method</div>
+    </div>
+  </div>
+</section>
+
+<!-- ══ SOCIAL PROOF ══ -->
+<section class="section">
+  <div class="wrap">
+    <h2 class="section-title">What Early Readers Are Saying ⭐</h2>
+    <div class="tgrid">
+      <div class="tcard">
+        <div class="stars">★★★★★</div>
+        <div class="ttext">"I was completely new to AI tools. This ebook helped me land my first ₹8,000 freelancing project within 3 weeks. Worth every rupee — and way more!"</div>
+        <div class="tauthor">Priya S.</div>
+        <div class="tplace">Pune, Maharashtra</div>
+      </div>
+      <div class="tcard">
+        <div class="stars">★★★★★</div>
+        <div class="ttext">"No fluff, just practical AI methods I could start immediately. I picked 2 ideas and I'm already earning ₹25,000/month as a side income. Highly recommend!"</div>
+        <div class="tauthor">Rahul M.</div>
+        <div class="tplace">Bangalore, Karnataka</div>
+      </div>
+      <div class="tcard">
+        <div class="stars">★★★★★</div>
+        <div class="ttext">"At ₹149 this is an absolute steal. Idea #7 alone paid for the ebook 50 times over in the first month. Best investment I made this year."</div>
+        <div class="tauthor">Ankit J.</div>
+        <div class="tplace">Delhi, NCR</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══ BOTTOM CTA ══ -->
+<section class="bottom-cta">
+  <div class="wrap">
+    <h2>Ready to Start Your <span style="color:var(--gold)">AI Income</span> Journey?</h2>
+    <p>Join thousands already earning with AI. Lock in your ₹149 price before it goes back to ₹499.</p>
+
+    <!-- Mini book + price repeat -->
+    <div style="display:flex;align-items:center;justify-content:center;gap:28px;margin-bottom:32px;flex-wrap:wrap;">
+      <img src="ebook-cover.jpg" alt="Ebook Cover" style="width:90px;border-radius:6px;box-shadow:0 12px 32px rgba(124,58,237,.5);" />
+      <div style="text-align:left;">
+        <div style="font-size:13px;color:#64748b;font-weight:700;text-transform:uppercase;letter-spacing:.8px;">eBook PDF</div>
+        <div style="font-size:17px;font-weight:800;color:#e2e8f0;margin-bottom:4px;">How to Make Money Using AI</div>
+        <div style="font-size:14px;color:#475569;text-decoration:line-through;">₹499</div>
+        <div style="font-size:28px;font-weight:900;color:var(--green);line-height:1;">₹149</div>
+      </div>
+    </div>
+
+    <div class="cta-wrap">
+      <a href="https://payments.cashfree.com/forms/zerotocreator" class="cta-btn">
+        ⚡ Yes! I Want This for ₹149 →
+      </a>
+    </div>
+    <div class="trust-row" style="margin-top:16px;">
+      <span>🔒 Secure Checkout via Cashfree</span>
+      <span>⚡ Instant Access After Payment</span>
+    </div>
+  </div>
+</section>
+
+<!-- ══ FAQ ══ -->
+<section class="section">
+  <div class="wrap">
+    <h2 class="section-title">Frequently Asked Questions</h2>
+    <div class="faq-list">
+      <div class="faq">
+        <div class="faq-q" onclick="toggleFaq(this)">How do I get the ebook after payment? <span class="faq-arr">▼</span></div>
+        <div class="faq-a"><div class="faq-a-in">Immediately after payment, you'll be redirected to a Thank You page where you can download the PDF instantly. A download link is also sent to your email automatically.</div></div>
+      </div>
+      <div class="faq">
+        <div class="faq-q" onclick="toggleFaq(this)">Is the payment 100% secure? <span class="faq-arr">▼</span></div>
+        <div class="faq-a"><div class="faq-a-in">Yes! We use Cashfree — one of India's most trusted payment gateways — for fully encrypted transactions. We never store your card or bank details.</div></div>
+      </div>
+      <div class="faq">
+        <div class="faq-q" onclick="toggleFaq(this)">Do I need any AI knowledge or tech skills? <span class="faq-arr">▼</span></div>
+        <div class="faq-a"><div class="faq-a-in">Not at all! The ebook is written specifically for complete beginners. Each idea has step-by-step guidance and free tools you can start using within minutes.</div></div>
+      </div>
+      <div class="faq">
+        <div class="faq-q" onclick="toggleFaq(this)">How long will ₹149 price be available? <span class="faq-arr">▼</span></div>
+        <div class="faq-a"><div class="faq-a-in">This is a limited launch offer. The timer at the top of the page shows exactly how long this price lasts. Once it expires, the price returns to ₹499 permanently.</div></div>
+      </div>
+      <div class="faq">
+        <div class="faq-q" onclick="toggleFaq(this)">Can I read this on my phone or tablet? <span class="faq-arr">▼</span></div>
+        <div class="faq-a"><div class="faq-a-in">Yes! You receive a standard PDF file that works on any device — smartphone, tablet, laptop, or desktop. Keep it forever and read anytime, even offline.</div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <p>© 2025 How to Make Money Using AI &nbsp;·&nbsp; <a href="#">Privacy Policy</a> &nbsp;·&nbsp; <a href="#">Refund Policy</a> &nbsp;·&nbsp; <a href="mailto:support@yourdomain.com">Contact</a></p>
+    <p style="margin-top:8px;">Payments powered by <strong style="color:#94a3b8;">Cashfree</strong> · 256-bit SSL Encrypted · Your data is always safe.</p>
+  </div>
+</footer>
+
+<!-- ══ PAYMENT MODAL ══ -->
+<div class="modal-ov" id="payModal">
+  <div class="modal">
+    <button class="modal-x" onclick="closeModal()">✕</button>
+    <div class="modal-logo">🔒</div>
+    <h2>Complete Your Order</h2>
+    <div class="modal-sub">
+      Secure checkout — Pay <strong>₹149</strong> <span style="color:#475569;text-decoration:line-through;font-size:12px;">₹499</span> and get instant access
+    </div>
+
+    <form id="checkoutForm" onsubmit="initiatePayment(event)">
+      <div class="fgrp">
+        <label>Full Name</label>
+        <input type="text" id="cName" placeholder="Your full name" required minlength="2"/>
+      </div>
+      <div class="fgrp">
+        <label>Email Address</label>
+        <input type="email" id="cEmail" placeholder="you@email.com" required/>
+      </div>
+      <div class="fgrp">
+        <label>Phone Number</label>
+        <input type="tel" id="cPhone" placeholder="10-digit mobile number" required pattern="[0-9]{10}" maxlength="10"/>
+      </div>
+      <button type="submit" class="pay-btn" id="payBtn">⚡ Pay ₹149 Securely</button>
+    </form>
+    <div class="modal-lock">🔒 Encrypted · Secured by Cashfree · Instant PDF Access</div>
+  </div>
+</div>
+
+<!-- TOAST -->
+<div class="toast" id="toast"></div>
+
+<script>
+  /* ── CASHFREE CONFIG ── */
+  const CFG = {
+    // Automatically connects to backend on port 3000 if opened on another port
+    CREATE_ORDER_URL: window.location.port === '3000' ? '/api/create-order' : (window.location.origin.includes('localhost') ? 'http://localhost:3000/api/create-order' : '/api/create-order'),
+    RETURN_URL: window.location.origin + '/thank-you.html',
+    CASHFREE_MODE: 'sandbox', // change to 'production' when live
+    AMOUNT: 149, 
+    CURRENCY: 'INR',
+    NOTE: 'How to Make Money Using AI — 25 Proven Ideas (eBook)'
+  };
+
+  /* ── 3D BOOK tilt on mouse move ── */
+  const book = document.getElementById('book3d');
+  document.addEventListener('mousemove', e => {
+    const cx = window.innerWidth / 2, cy = window.innerHeight / 2;
+    const dx = (e.clientX - cx) / cx, dy = (e.clientY - cy) / cy;
+    book.style.transform = `rotateY(${-28 + dx * 8}deg) rotateX(${4 - dy * 4}deg)`;
+  });
+
+
+  /* ── MODAL ── */
+  function openModal(){document.getElementById('payModal').classList.add('on');document.body.style.overflow='hidden';}
+  function closeModal(){document.getElementById('payModal').classList.remove('on');document.body.style.overflow='';}
+  document.getElementById('payModal').addEventListener('click',e=>{if(e.target===document.getElementById('payModal'))closeModal();});
+
+  /* ── FAQ ── */
+  function toggleFaq(el){
+    const item = el.closest('.faq'), wasOpen = item.classList.contains('open');
+    document.querySelectorAll('.faq').forEach(f=>f.classList.remove('open'));
+    if(!wasOpen) item.classList.add('open');
+  }
+
+  /* ── TOAST ── */
+  function toast(msg,ms=3500){
+    const t=document.getElementById('toast');
+    t.textContent=msg; t.classList.add('on');
+    setTimeout(()=>t.classList.remove('on'),ms);
+  }
+
+  /* ── PAYMENT ── */
+  async function initiatePayment(e){
+    e.preventDefault();
+    const btn=document.getElementById('payBtn');
+    const name=document.getElementById('cName').value.trim();
+    const email=document.getElementById('cEmail').value.trim();
+    const phone=document.getElementById('cPhone').value.trim();
+    if(!name||!email||!phone){toast('⚠️ Please fill in all fields.');return;}
+    btn.disabled=true; btn.textContent='⏳ Processing...';
+    try {
+      const r=await fetch(CFG.CREATE_ORDER_URL,{
+        method:'POST',
+        headers:{'Content-Type':'application/json'},
+        body:JSON.stringify({amount:CFG.AMOUNT,currency:CFG.CURRENCY,
+          customer_name:name,customer_email:email,customer_phone:phone,
+          order_note:CFG.NOTE,return_url:CFG.RETURN_URL})
+      });
+      if(!r.ok){const err=await r.json().catch(()=>({}));throw new Error(err.message||'Server error');}
+      const {payment_session_id,order_id}=await r.json();
+      if(!payment_session_id) throw new Error('Invalid server response (missing payment_session_id).');
+
+      // Initialize Cashfree JS SDK v3
+      let cashfree;
+      if (typeof Cashfree !== 'undefined') {
+        cashfree = Cashfree({ mode: CFG.CASHFREE_MODE });
+      } else if (typeof load !== 'undefined') {
+        cashfree = await load({ mode: CFG.CASHFREE_MODE });
+      } else {
+        throw new Error('Cashfree SDK is not available. Check your internet connection.');
+      }
+
+      // Launch Cashfree checkout popup or redirect
+      await cashfree.checkout({
+        paymentSessionId: payment_session_id,
+        redirectTarget: "_self"
+      });
+    } catch(err){
+      console.error(err);
+      toast('❌ '+(err.message||'Something went wrong. Try again.'));
+      btn.disabled=false; btn.textContent='⚡ Pay ₹149 Securely';
+    }
+  }
+</script>
+</body>
+</html>
