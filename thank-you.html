@@ -7,6 +7,36 @@
   <link rel="icon" type="image/png" href="favicon.png" />
   <link rel="shortcut icon" href="favicon.ico" />
   <link rel="apple-touch-icon" href="apple-touch-icon.png" />
+
+  <!-- Meta Pixel Code -->
+  <script>
+    !function(f,b,e,v,n,t,s)
+    {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+    n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+    if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+    n.queue=[];t=b.createElement(e);t.async=!0;
+    t.src=v;s=b.getElementsByTagName(e)[0];
+    s.parentNode.insertBefore(t,s)}(window, document,'script',
+    'https://connect.facebook.net/en_US/fbevents.js');
+    fbq('init', '1433759205589900');
+    fbq('track', 'PageView');
+    if (!sessionStorage.getItem('ai_ebook_purchase_tracked')) {
+      fbq('track', 'Purchase', {
+        content_name: 'How to Make Money Using AI — 25 Proven Ideas',
+        content_type: 'product',
+        content_ids: ['ai-money-2026-ebook'],
+        value: 149,
+        currency: 'INR'
+      });
+      sessionStorage.setItem('ai_ebook_purchase_tracked', '1');
+    }
+  </script>
+  <noscript>
+    <img height="1" width="1" style="display:none"
+    src="https://www.facebook.com/tr?id=1433759205589900&ev=Purchase&noscript=1"/>
+  </noscript>
+  <!-- End Meta Pixel Code -->
+
   <style>
     *, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
     html { scroll-behavior: smooth; }
@@ -245,8 +275,8 @@
     ⬇️ Download Your eBook Now (PDF)
   </a>
   <div class="download-note">
-    📧 A download link has also been sent to your email.<br/>
-    Having trouble? <a href="mailto:support@yourdomain.com" style="color:#7c3aed;">Contact Support</a>
+    💾 Save the PDF to your phone or laptop right away.<br/>
+    Having trouble? <a href="mailto:zerotocreatorsupport@gmail.com" style="color:#7c3aed;">Contact Support</a>
   </div>
 
   <hr class="divider" />
@@ -290,13 +320,13 @@
 </div>
 
 <footer>
-  <p>© 2025 How to Make Money Using AI · <a href="index.html">Back to Home</a></p>
+  <p>© 2026 How to Make Money Using AI · <a href="/">Back to Home</a> · <a href="/privacy">Privacy</a> · <a href="/terms">Terms</a></p>
 </footer>
 
 <script>
   // Extract order ID from URL params
   const params = new URLSearchParams(window.location.search);
-  const orderId = params.get('order_id');
+  const orderId = params.get('order_id') || params.get('cf_id');
 
   if (orderId) {
     document.getElementById('orderId').textContent = '#' + orderId.substring(0, 12).toUpperCase();
@@ -323,7 +353,7 @@
   */
 
   // Update share URLs with current page origin
-  const pageUrl = encodeURIComponent(window.location.origin + '/index.html');
+  const pageUrl = encodeURIComponent(window.location.origin + '/');
   document.querySelectorAll('.share-btn').forEach(btn => {
     btn.href = btn.href.replace('YOUR_PAGE_URL', pageUrl);
   });
